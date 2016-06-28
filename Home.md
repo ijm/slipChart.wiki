@@ -3,7 +3,10 @@ Original Nasa figure that caught my eye :
 
 Example 1, recreating the figure.
 ![](https://github.com/ijm/slipChart/raw/master/images/nasa-slip-orig.jpg)
+([PDF version](https://github.com/ijm/slipChart/blob/master/slipOrig/nasa-slip-orig.pdf))
 
 Example 2, vertical timeline version.
 ![](https://github.com/ijm/slipChart/raw/master/images/nasa-slip-vert.jpg)
+([PDF version](https://github.com/ijm/slipChart/blob/master/slipVert/nasa-slip-vert.pdf))
+
 
